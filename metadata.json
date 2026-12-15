@@ -1,0 +1,6 @@
+{
+  "name": "Auggent",
+  "description": "An interactive agential material composition studio exploring xenial Anthrobot ⋈ χ couplings, apicobasal eversion, toroidal hydrodynamics, and non-movers as contemplative attractors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
